@@ -30,12 +30,20 @@ SET time_zone = "+00:00";
 --
 
 CREATE TABLE `music` (
-  `id` int(11) NOT NULL,
-  `song_name` varchar(30) NOT NULL,
+  `id` int(10) NOT NULL,
+  `song_name` varchar(30) CHARACTER SET utf8 NOT NULL,
   `bpm` int(11) NOT NULL,
-  `artist_name` varchar(30) NOT NULL,
+  `artist_name` varchar(30) CHARACTER SET utf8 NOT NULL,
   `play_time` time NOT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1;
+
+--
+-- テーブルのデータのダンプ `music`
+--
+
+INSERT INTO `music` (`id`, `song_name`, `bpm`, `artist_name`, `play_time`) VALUES
+(1, '勇気100%', 140, '光GENJI', '04:10:00'),
+(2, '紅', 157, 'XJAPAN', '05:52:00');
 
 --
 -- Indexes for dumped tables
@@ -55,7 +63,7 @@ ALTER TABLE `music`
 -- AUTO_INCREMENT for table `music`
 --
 ALTER TABLE `music`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+  MODIFY `id` int(10) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=3;
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
