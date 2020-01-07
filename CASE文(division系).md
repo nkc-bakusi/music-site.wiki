@@ -1,0 +1,7 @@
+CASE 
+		WHEN bpm BETWEEN 0 AND 50 THEN 1
+		WHEN bpm BETWEEN 50 AND 100 THEN 2
+		WHEN bpm > 100 THEN 3
+		END AS bpm_division,
+
+こんな感じのをSELECT句に追加
